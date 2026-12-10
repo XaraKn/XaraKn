@@ -1,7 +1,7 @@
 Ladies and Gentlemen!
 Whoever you are welcome to this README its about me!
 *** Now I sound too narcissistic 
-Anyway,there is nothing you can do about that though , can you ? 
+Anyways,there is nothing you can do about that though , can you ? 
 
 
 Here's the run down:
